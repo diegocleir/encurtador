@@ -1,0 +1,11 @@
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/bin/Debug/net10.0/Encurtador.Application.deps.json
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/bin/Debug/net10.0/Encurtador.Application.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/bin/Debug/net10.0/Encurtador.Application.pdb
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/Encurtador.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/Encurtador.Application.AssemblyInfoInputs.cache
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/Encurtador.Application.AssemblyInfo.cs
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/Encurtador.Application.csproj.CoreCompileInputs.cache
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/Encurtador.Application.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/refint/Encurtador.Application.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/Encurtador.Application.pdb
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Application/obj/Debug/net10.0/ref/Encurtador.Application.dll

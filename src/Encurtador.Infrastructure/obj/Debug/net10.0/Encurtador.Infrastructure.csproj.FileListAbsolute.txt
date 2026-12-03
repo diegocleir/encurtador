@@ -1,0 +1,15 @@
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/bin/Debug/net10.0/Encurtador.Infrastructure.deps.json
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/bin/Debug/net10.0/Encurtador.Infrastructure.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/bin/Debug/net10.0/Encurtador.Infrastructure.pdb
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/bin/Debug/net10.0/Encurtador.Application.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/bin/Debug/net10.0/Encurtador.Application.pdb
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.csproj.AssemblyReference.cache
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.AssemblyInfoInputs.cache
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.AssemblyInfo.cs
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtad.2ABD6BFE.Up2Date
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/refint/Encurtador.Infrastructure.dll
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/Encurtador.Infrastructure.pdb
+/Users/diegocleir/_/projetos/encurtador/src/Encurtador.Infrastructure/obj/Debug/net10.0/ref/Encurtador.Infrastructure.dll

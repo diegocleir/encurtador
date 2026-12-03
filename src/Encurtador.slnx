@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Encurtador.Api/Encurtador.Api.csproj" />
+  <Project Path="Encurtador.Application/Encurtador.Application.csproj" />
+  <Project Path="Encurtador.Infrastructure/Encurtador.Infrastructure.csproj" />
+  <Project Path="Encurtador.Tests/Encurtador.Tests.csproj" />
+</Solution>
